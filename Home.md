@@ -38,6 +38,8 @@ GitHub pull requests are the recommended way to contribute to the FreeSWITCH sou
 
   * https://github.com/signalwire/freeswitch/pulls
 
+New contributions to FreeSWITCH should be tested. See [[Writing tests in FreeSWITCH]] for details on how to do this.
+
 ## Community
 
 Slack is our chat system where the developers, the FreeSWITCH team, and the most active users are present.
