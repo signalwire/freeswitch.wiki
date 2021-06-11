@@ -145,6 +145,7 @@ TESTS = $(noinst_PROGRAMS)
 ```
 
 ## Running the tests
+Make sure you did run `make install` after build.
 
 To run the FreeSWITCH core/module tests:
 `make check`
